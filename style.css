@@ -1,0 +1,241 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* .container{
+    max-width: 1100px;
+} */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+ }
+
+ .header{
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    top: 30px;
+    margin-top: 40px;
+
+ }
+ .header i{
+    color: #fdd835;
+    font-size: 30px;
+    margin: 0 auto;
+ }
+ .header p{
+    font-size: 14px;
+    margin-top: 15px;
+    color: #333;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+
+ .Button{
+   width: 850px;
+   margin: 0px auto;
+   margin-top: 20px;
+
+ }
+
+ .add-btn{
+    background: #fdd835;
+     padding: 7px 10px; 
+     border-radius: 20px;
+     font-weight: bold;
+     margin-top: 50px;
+     border: none;
+ }
+
+ .search-bar{
+    border-radius: 20px;
+    padding: 8px 12px;
+    float: right;
+    margin-top: 50px;
+    
+ } 
+ 
+ .inventory-div{
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 1000px;
+    height: 50px;
+    background-color: white;
+    border-radius: 20px;
+   
+ }
+ 
+ .inventory{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: white;
+   /* margin: 0 auto; */
+    border-radius: 20px;
+    margin-top: 20px;
+ }
+ 
+ .inventory h3{
+    font-weight: bold;
+    margin-left: 20px;   
+    font-size: 25px;
+    margin-top: 10px;
+
+ }
+
+ .inventory p{
+    text-align: center;
+    margin-top: 10px;
+   margin-left: 530px;
+   width: 80px;
+   background: #fdd835;
+    padding: 5px 5px;
+    border-radius: 30px;
+    font-weight: bold;
+    
+ }
+ .container{
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin: 0 auto;
+    margin-top: 30px;
+    width: 840px;
+   border-radius: 20px;
+   background-color: white;
+
+ }
+
+ hr{
+    margin-top: 20px;
+    margin-left:  20px;
+    margin-right:-30px ;
+ }
+.cars{
+    width: 250px;
+    height: 285px;
+    background-color: lightgrey;
+    margin: 15px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.car-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    height: 30%;              /* instead of fixed 100px */
+    width: 100%;
+    font-size: 40px; 
+    background-color: lemonchiffon;
+   
+    /* border-radius: 20px; */
+    border-radius: 20px 20px 0 0;
+}
+
+.car-name{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 20px;
+}
+
+.car-name h5{
+    font-weight: bold;
+    
+}
+.car-name p{
+    font-weight: bold;
+}
+
+.price{
+    max-width: 10px;
+    color: darkorange;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 3px 20px 0 20px;
+}
+
+.detail{
+    color: gray;
+    font-size: 14px;
+    margin: 10px 20px 10px 20px;
+}
+
+.description{
+    margin: 10px 20px 0 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.edit{
+    border-radius: 20px;
+     margin: 10px 0 0 20px;
+     width: 60px;
+    background-color: #ccc;
+    padding: 3px;
+   
+}
+
+.delete{
+    border-radius: 20px;
+    width: 80px;
+    margin: 10px 0 20px 20px;
+    background-color: red;
+    padding: 5px;
+    
+}
+
+    
+/* 📱 Tablets */
+@media (max-width: 900px) {
+  .Button {
+    width: 90%;  /* shrink to fit screen */
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  .cars {
+    flex: 1 1 calc(50% - 30px); /* 2 per row */
+    max-width: calc(50% - 30px);
+  }
+}
+
+/* 📱 Mobiles */
+@media (max-width: 600px) {
+  .Button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .search-bar {
+    float: none;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .cars {
+    flex: 1 1 100%; /* 1 per row */
+    max-width: 100%;
+  }
+
+  .inventory-div {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .inventory p {
+    margin-left: 0;
+  }
+}
